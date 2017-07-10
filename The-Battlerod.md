@@ -1,0 +1,45 @@
+# Tooltip Breakdown
+The Battlerod tooltip contains a wealth of information about the performance of that battlerod. The tooltip lines are:
+
+## Fishing Damage
+The damage this rod does per bob. This damage is then divided by the number of bobbers the rod will cast, so if a battlerod with 300 damage and three bobbers will cause 100 damage for each one.
+
+## Fishing Power
+As it can be used as a normal fishing rod, all battlerods have a fishing power percentage.
+
+## Number of Bobbers
+Present in rods that natively launch more than one bobber, this tells you how many bobbers will this rod launch with no bobber number modifiers.
+
+## Tensile Strength
+The force (in average) before this rod line breaks when reeling. Measured in pixels per second, a rod with 16pix/s tensile strength will break if the enemy (or you) are walking away from each other faster than one tile per second.
+
+## Bob time
+A bob is when the bobber inflicts damage. Bob time is the time, in seconds, that must pass for damage to be dealt again. This value is the maximum time it will take the rod to cause damage, but the first damage time is random between 0 and this time. It can be sped up (or slowed down) by several accessories and one potion.
+
+## Reel Acceleration
+Measured in pixels per second squared, this is how fast you will gain speed to drag the enemy towards you (or the other way around)
+
+## Effect Tooltip
+A small description at the end of the tooltip that describes any extra effects this rod may have. (Not always accurate, sometimes may be a joke).
+
+# Controls
+
+Battlerods have two sets of controls: the ones when you aren't stuck to an enemy, and when you are stuck to an enemy.
+
+## Not stuck to an enemy
+
+It's pretty much the same as the normal fishing rod: pressing the left mouse button will cast the line in the direction your cursor is aiming. Pressing it again afterwards will retract the line. If you leave the bobber in liquid and that battlerod can fish in it and you have bait, there is a chance the bobber will go up and down quickly, and if you reel in (press Left mouse button) then you may get a fished item.
+
+The major difference from normal fishing rods is that battlerods also respond to Right mouse button. In this case, it acts same as left click, only if you leave the mouse button pressed, it will continue to launch and retract the line.
+
+If when you cast the line you hit an enemy, or if while the bobber is laying around an enemy collides with it, the bobber will attach to the enemy and the next sections of controls applies.
+
+## Stuck to an Enemy 
+
+Whenever you are stuck to the enemy, an invisible timer will count down until it reaches 0, and then causes damage to that enemy. Pressing the Right mouse button will release you from that enemy by breaking the line. Pressing the Left Mouse button, however, has an interesting effect. You begin to Reel the enemy. 
+
+### Reeling
+
+If the enemy is small enough, Pressing the Left Mouse Button will cause that enemy to stop right where it is and, if not forcing the line, will start moving towards you. If the enemy is too big for that battlerod to handle, you get stopped in place and start getting dragged towards the enemy. In either cases, the longer you reel, the faster you move towards each other. While reeling, the time needed to cause damage is reduced by half, which is very good in the beginning, when bob times are 2 seconds a piece, but becomes less useful later on, as bob times decrease.
+
+When reeling an enemy, it is possible that the line will break from the excess force. This will not happen if your line is unbreakable (such as with the high test fishing line and angler bag accessories). There are also accessories that allow you to always be pulled towards the enemy or the other way around.
