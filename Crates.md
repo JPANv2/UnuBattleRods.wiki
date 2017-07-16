@@ -26,15 +26,15 @@ Besides crate-specific drops, most crates also have the following drops:
 
 Assume that a crate contains this drops as well as the ones listed on its category, unless stated otherwise.
 
-### Granite Crate ###
-!(https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Crates/GraniteCrate.png)
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Crates/GraniteCrate.png]] Granite Crate ###
+
 This crate can be caught in any pond located within a Granite sub Biome, composed of at least 75 Granite Blocks. It contains:
 * 1/20 chance to have one Night Vision Helmet;
 * 1/5 chance to contain either one Granite Golem Statue, one Woman Statue or one Skeleton Statue;
 * One piece of Granite Furniture;
 * 25 to 75 pieces of Granite.
 
-### Marble Crate ###
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Crates/MarbleCrate.png]] Marble Crate ###
 This crate can be caught in any pond located within a Marble sub Biome, composed of at least 75 Marble Blocks. It contains:
 * 1/20 chance to have one Pocket Mirror;
 * 1/20 chance to have one Medusa Head;
@@ -42,7 +42,7 @@ This crate can be caught in any pond located within a Marble sub Biome, composed
 * One piece of Marble Furniture;
 * 25 to 75 pieces of Marble.
 
-### Soul Crate ###
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Crates/SoulCrate.png]] Soul Crate ###
 This crate can be caught by fishing in the Hallow, Crimson or Corruption, as well by fishing anywhere with one of the Evil Rods, the Spectre battlerod and the Lifeforce Battlerod. It contains:
 * If a Spectre or Lifeforce Battlerod are present in your inventory while opening the crate, 1 to 4 Ectoplasm;
 * 1/3 chances to contain 1-8 Boss souls (rolled independently for each) if you have beaten the respective boss;
