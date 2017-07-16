@@ -87,7 +87,7 @@ These accessories change the rate between your bob speed and damage. Fast Metron
 * Crafted with the previous metronome and 15 Chlorophyte Bars at a Tinkerer's Workbench.
 
 ## Shafts ##
-Accessories meant to redirect your damage to somewhere else, or try and eliminate it entirely. Composed of two families: The Mana Shield family provides damage reduction at the cost of mana, and the Projectile Canceler shaft gives a 30% chance to completely avoid any incoming (hostile) projectile.
+Accessories meant to redirect your damage to somewhere else, or try and eliminate it entirely. Composed of two families: The Mana Shield family provides damage reduction at the cost of mana, and the Projectile Canceler shaft gives a 30% chance to completely avoid any incoming (hostile) projectile. Only one can be equipped at a time.
 
 ### Mana Shield Shaft ###
 * 15% damage is deducted from your mana instead.
@@ -109,7 +109,7 @@ Accessories meant to redirect your damage to somewhere else, or try and eliminat
 * Projectile Nullification is calculated once per player, and if one negates, all get negated.
 
 ## Reels ###
-Accessories that provide Bob Escalation damage bonus. Currently, only magic-costing Mana escalation bonus reels exist.
+Accessories that provide Bob Escalation damage bonus. Currently, only magic-costing Mana escalation bonus reels exist. Only one can be equipped at a time.
 
 ### Mana Escalation Reel ###
 * Gives 2% escalation bonus at the cost of 8 mana per second.
@@ -123,3 +123,110 @@ Accessories that provide Bob Escalation damage bonus. Currently, only magic-cost
 * Gives 12% escalation bonus to a maximum of 300% at the cost of 32 mana per second.
 * Crafted with one Stronger Mana Escalation Reel and 2 Fractalite Bars at a Tinkerer's Workbench.
 
+## Wires ##
+A "Loose" collection of accessories that cause a variety of different effects. Most wires can be stacked with one another.
+
+### Hookshot Wire ###
+* When reeling, always go towards the target.
+* Crafted with 25 cobweb at a Workbench.
+
+### Titan Wire ###
+* When reeling, the target is always moved towards you, and your fishing line never breaks.
+* Crafted with a High Test Fishing Line and 15 Titanium/Adamantite at a Tinkerer's Workbench.
+
+### Link Cable ###
+* Damage dealt increases based on the number of enemies hooked.
+* Crafted with 25 Wire and 10 Gold/Platinum Bars at a Tinkerer's Workbench.
+* Damage increase is of 8% per enemy up to 8 enemies hooked, or 2% per enemy if more than 8 are hooked.
+
+### Redirector Wire ###
+* Thorns damage is instead dealt equally to all enemies with your bobber attached.
+* Crafted with a Link Cable and 5 diamonds at a Tinkerer's Workbench.
+* This means, if you had 10% thorns and received a 50 damage hit, the hitting enemy would take no damage and all the hooked enemies would take 5 damage.
+
+### Thorny Redirector Wire ###
+* An upgrade to the above wire, Deals thorns damage to both attacker and all enemies attached equally.
+* Crafted with a Redirector Wire, 5 Thorns Potions and 25 Cactus at a Tinkerer's Workbench.
+* This means, if you had 10% thorns and received a 50 damage hit, the hitting enemy would take 5 damage and all the hooked enemies would take 5 damage.
+
+### Moon Wire ###
+* Fishing Damage is affected by Moon phase, weather and time of day, same as fishing.
+* Crafted with High Test Fishing Line and a Moon Charm at a Tinkerer's Workbench.
+* Most Damage Possible with this accessory is early morining, raining during a full moon, reaching 80% damage increase, while the lowest possible is New moon, clear sky in the afternoon/ midnight, where it decreases damage by 20%.
+
+### Syphoning Wire ###
+* Provides 10% Mana Syphoning from damage dealt with a rod.
+* Crafted with High Test Fishing Line, 1 Energy Amalgamate, 5 Fractalite Bar and 5 Mana Crystals at a Tinkerer's Workbench.
+
+### Vampiric Wire ###
+* Provides 10% Life Steal from damage dealt with a rod.
+* Crafted with High Test Fishing Line, 5 Energy Amalgamate, 5 Fractalite Bar and 5 Life Crystals at a Tinkerer's Workbench.
+* This is amongst the most powerful items in the mod, as with a High level battlerod, it is well possible to drain 100+ health per bob.
+
+## Hooks ##
+Another loose collection of vaguely related items, they are mostly oriented to increase damage output on certain conditions.
+
+### Barbed Hook ###
+* Increases fishing Critical chance by 10%
+* Crafted with 25 Spikes and one hook at a Tinkerer's Workbench.
+
+### Super Barbed Hook ###
+* Increases fishing Critical chance by 20%
+* Crafted with 25 Wooden Spikes and one Barbed Hook at a Tinkerer's Workbench.
+
+### Rusty Hook ###
+* Increased fishing damage while enemy is under water (by 20%)
+* Drops from any enemy killed while underwater with 4% chance
+
+### Sealed Hook ###
+* Decreases hooked enemy damage by 20%
+* Crafted with 3 Star Mix, 5 Souls of Night and one Hook at a Tinkerer's Workbench.
+
+### Heavenly Hook ###
+* Increases damage based on player altitude.
+* Crafted with 5 Fallen Stars, 15 Sunplate blocks, 5 Souls of Light and one Hook at a Tinkerer's Workbench.
+* Maximum damage possible is while in space (or, counterintuitively, in hell), increasing by 30%
+
+### Hook Set ###
+* Combines the effects of the last 4 hooks in one.
+* Crafted with one of each last 4 hooks, one hook (the vanilla one) and 5 cobweb at a Tinkerer's Workbench.
+* Cannot be equipped if one of the component hooks is also equipped, but all 4 component hooks can be equipped in parallel.
+
+### Currency Hook ###
+* 0.5% chance for an hooked enemy to drop some money after a bob. Money types change with game progression.
+* Crafted with a Lucky Coin and a hook at a Tinkerer's Workbench.
+* Chance for Silver Coins only after hardmode and chance for Gold Coins only after Plantera.
+
+### Crate Calling Hook ###
+* 5% chance for the enemy dropping a crate on kill. Crate type depends on the rod used.
+* Crafted with 5 Wooden Crates and a hook at a Tinkerer's Workbench.
+* It has a chance to collect wooden, iron and golden crates, as well as the crates the rod can catch.
+
+### Urgency Bob Speeder ###
+* Increases bob speed by up to 75% the lower the user health is.
+* Crafted with 3 Star Mix, 5 Souls of Night  5 Souls of Light and one Hook at a Tinkerer's Workbench.
+
+### Wormicide ###
+* Doubles fishing damage on Worm-type enemies
+* Crafted with 25 cobweb, 5 Flasks of Poison and 1 hook at a Tinkerer's Workbench.
+* This is one of the most situational-yet-useful accessories in the mod. Try to craft one as early as possible to deal with the Eater of Worlds and The Destroyer.
+
+## Other Accessories ##
+There are some accessories that are not categorized in the above categories.
+
+### Bob Scope ###
+* Tries to send all your bobbers where you are aiming.
+* Crafted with 8 gold/platinum and 2 lenses at any anvil.
+
+### Bob Accelerator ###
+* Increases casting speed, allowing the bobbers to fly farther.
+* Crafted with 10 gold/platinum and 10 wire at any anvil.
+
+### Discardable Bobs ###
+* Allows you to Right-click to destroy the Bobbers immediately, allowing you to recast faster.
+* Crafted with 8 cobweb at the workbench.
+
+### Faster Fishing Kit ###
+* Makes the above three effects.
+* Created with the above three accessories at a Tinkerer's Workbench.
+* While they can be equipped at the same time, their effects won't stack.
