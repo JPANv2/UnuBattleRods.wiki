@@ -27,6 +27,7 @@ Besides crate-specific drops, most crates also have the following drops:
 Assume that a crate contains this drops as well as the ones listed on its category, unless stated otherwise.
 
 ### Granite Crate ###
+!(https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Crates/GraniteCrate.png)
 This crate can be caught in any pond located within a Granite sub Biome, composed of at least 75 Granite Blocks. It contains:
 * 1/20 chance to have one Night Vision Helmet;
 * 1/5 chance to contain either one Granite Golem Statue, one Woman Statue or one Skeleton Statue;
