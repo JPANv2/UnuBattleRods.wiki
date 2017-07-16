@@ -8,7 +8,7 @@ The damage this rod does per bob. This damage is then divided by the number of b
 
 Fishing Damage, as most damage types, has a main modifier called the Fishing Damage Bonus, which can be increased by many items across the mod. It is also increased by the largest damage Bonus you have for any of the Vanilla classes. So, if you only had a Warrior's Emblem equipped, you would have 15% damage bonus for melee, but also 15% damage bonus for Fishing. If you had 10% bonus for melee and 20% for magic, you would also have 20% Fishing damage bonus.
 
-There is also a bonus from Bob Escalation, where as long as you have the bobber stuck to an enemy, you have a base increase of some percentage per second up to (usually)2 times the damage. The Bob Escalation potion provides 2% per second, so you would need to be stuck to the same enemy for 50 seconds to reach full double damage. There are also bob escalation items that inflict a mana cost that has to be paid for escalation to be maintained.
+There is also a bonus from Bob Escalation, where as long as you have the bobber stuck to an enemy, you have a base increase of some percentage per second up to (usually)2 times the base damage. The Bob Escalation potion provides 2% per second, so you would need to be stuck to the same enemy for 50 seconds to reach full double damage. There are also bob escalation items that inflict a mana cost that has to be paid for escalation to be maintained. Bob escalation keeps adding damage even when the enemy is invulnerable, but the bobber is still stuck (such as when the moon lord eyes close).
 
 ## Fishing Power
 As it can be used as a normal fishing rod, all battlerods have a fishing power percentage.
