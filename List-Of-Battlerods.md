@@ -246,5 +246,130 @@ Can catch Spooky crates in any body of water.
 
 Recipe: 250 Spooky Wood, 5 Cobweb @ Mythril/Orichalcum Anvil
 
-This rod shoots bats when wet, meaning it is good for crowd control. It only has one bobber, meaning its entire 150 base damage goes towards that. However, by the time you get this (unless a Pumpkin Moon occurs before getting hallowed by some mod) it is outclassed by any other rod. It is the only rod that can catch Spooky crates, which contain many goodies from the Pumpkin Moon Event, so there's that at least.
+This rod shoots bats when wet, meaning it is good for crowd control. It only has one bobber, meaning its entire 150 base damage goes towards that. However, by the time you get this (unless a Pumpkin Moon occurs before getting hallowed by some mod) it is outclassed by any other rod. It is the only rod that can catch Spooky crates, which contain many goodies from the Pumpkin Moon Event, and it has 55% fishing power, so there's that at least.
 
+## [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Rods/HardMode/ChlorophyteBattlerod.png]] Chlorophyte Battle Rod [[https://github.com/JPANv2/UnuBattleRods/blob/master/Projectiles/Bobbers/HardMode/ChlorophyteBobber.png]] ##
+[[https://github.com/JPANv2/UnuBattleRods/blob/master/wiki_images/Battlerods/Hard%20Mode%20Rods/Chlorophyte_Battlerod.png]]
+
+Can catch Chlorophyte crates in any body of water.
+
+Recipe: 12 Chlorophyte Bars, 5 Cobweb @ Mythril/Orichalcum Anvil
+
+Its effect is basically the same as Spore Sac, only it's centered around the Bobber. I recommend this rod mainly due to the fact it can catch Chlorophyte crates (which are a very good source of Chlorophyte Ore), and that it's one ingredient for one of the best pre-moonlord rods.
+
+## [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Rods/HardMode/TurtleBattlerod.png]] Turtle Battle Rod [[https://github.com/JPANv2/UnuBattleRods/blob/master/Projectiles/Bobbers/HardMode/TurtleBobber.png]] ##
+[[https://github.com/JPANv2/UnuBattleRods/blob/master/wiki_images/Battlerods/Hard%20Mode%20Rods/Turtle_Battlerod.png]]
+
+Can catch Chlorophyte crates in any body of water.
+
+Recipe: 12 Chlorophyte Bars, 1 Turtle Shell, 5 Cobweb @ Mythril/Orichalcum Anvil
+
+Its effect is 100% thorns damage, which is good. It is, however, pretty slow, having 2s bobs. And, as anyone ever trying to get the Turtle Armor knows, getting a turtle shell is ridiculously hard, so it's not worth the trouble.
+
+## [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Rods/HardMode/BeetleBattlerod.png]] Beetle Battle Rod [[https://github.com/JPANv2/UnuBattleRods/blob/master/Projectiles/Bobbers/HardMode/BeetleBobber.png]] ##
+[[https://github.com/JPANv2/UnuBattleRods/blob/master/wiki_images/Battlerods/Hard%20Mode%20Rods/Beetle_Battlerod.png]]
+
+Can catch Chlorophyte crates in any body of water.
+
+Recipe: 12 Chlorophyte Bars, 12 Beetle Husks, 5 Cobweb @ Mythril/Orichalcum Anvil
+
+Its an upgraded Bee Battle Rod, meaning it is very good at crowd control, which this mod seriously lacks. Just for that, it is worth getting. Usually, getting the drop you want from the golem will net you the beetle husks needed for this upgrade, and the chlorophyte is easy to get, so it's pretty much free to try it out.
+
+## [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Rods/HardMode/ShroomiteBattlerod.png]] Shroomite Battle Rod [[https://github.com/JPANv2/UnuBattleRods/blob/master/Projectiles/Bobbers/HardMode/ShroomiteBobber.png]] ##
+[[https://github.com/JPANv2/UnuBattleRods/blob/master/wiki_images/Battlerods/Hard%20Mode%20Rods/Shroomite_Battlerod.png]]
+
+Can catch Shroomite crates in any body of water.
+
+Recipe: 16 Shroomite Bars, 5 Cobweb @ Mythril/Orichalcum Anvil
+
+Its effect is limited in use (Mushrooms don't spread very far), but look at those stats! 120 base damage times 1/4 second bobs means 480 DPS, not counting crits, which is does natively nearly 1/4 of the time. It will kill most enemies in less than a second. It is also useful to get Shroomite without having to farm too many mushrooms, and is one of the ingredients to one of the best rods in pre-moonlord.
+
+## [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Rods/HardMode/SpectreBattlerod.png]] Spectre Battle Rod [[https://github.com/JPANv2/UnuBattleRods/blob/master/Projectiles/Bobbers/HardMode/SpectreBobber.png]] ##
+[[https://github.com/JPANv2/UnuBattleRods/blob/master/wiki_images/Battlerods/Hard%20Mode%20Rods/Spectre_Battlerod.png]]
+
+Can catch Soul crates in any body of water. Having one in the inventory is required to get Ectoplasm from Soul crates
+
+Recipe: 16 Spectre Bars, 5 Cobweb @ Mythril/Orichalcum Anvil
+
+It has life steal, making it great from the start. It also shoots a Magnet Sphere every once in a while, even when attached, which is cool. However, its 5 bobs (which are wonderful for fishing) divide the damage by 5, meaning each bob will do 48 damage minus defense, greatly reducing DPS and recovered life. It is still a wonderful rod, though.
+
+## [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Rods/HardMode/LifeforceBattlerod.png]] Lifeforce Battle Rod [[https://github.com/JPANv2/UnuBattleRods/blob/master/Projectiles/Bobbers/HardMode/LifeforceBobber.png]] ##
+[[https://github.com/JPANv2/UnuBattleRods/blob/master/wiki_images/Battlerods/Hard%20Mode%20Rods/Lifeforce_Battlerod.png]]
+
+Can catch Chlorophyte, Shroomite and Soul crates in any body of water. Can replace a Spectre rod as the requirement to get Ectoplasm from Soul crates
+
+Recipe: Chlorophyte, Shroomite and Spectre Battlerods (or their ingredients), 5 Energy Amalgamate, 5 Cobweb
+
+This is the rod I've been mentioning as the one of the best pre-moonlord rods. It has life steal, shoots Magnet Shperes, gives 52.5 damage per Bob, twice as fast as the Spectre rod. But it really shines with the Omnilure. It will hit so fast and so hard you will be recovering up to 50 hp per second! This rod even shines on the Pillars, being able to keep killing fast and hard and recover from the damage you take. It does present a problem on Moon Lord, as the heal only work when you are not leeched, but otherwise, this rod is awesome.
+
+## [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Rods/HardMode/FishronBattlerod.png]] Fishron Battle Rod [[https://github.com/JPANv2/UnuBattleRods/blob/master/Projectiles/Bobbers/HardMode/FishronBobber.png]] ##
+[[https://github.com/JPANv2/UnuBattleRods/blob/master/wiki_images/Battlerods/Hard%20Mode%20Rods/Fishron_Battlerod.png]]
+
+Cannot be crafted. Can only be obtained as a drop from Duke Fishron, with 1/5 chances.
+
+This rod is a direct upgrade to the Shroomite one. More damage, more speed... Too bad it's so rare, and slightly outclassed by the general utility of the Lifeforce Rod.
+
+## [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Rods/HardMode/TerraBattlerod.png]] Terra Battle Rod [[https://github.com/JPANv2/UnuBattleRods/blob/master/Projectiles/Bobbers/HardMode/TerraBobber.png]] ##
+[[https://github.com/JPANv2/UnuBattleRods/blob/master/wiki_images/Battlerods/Hard%20Mode%20Rods/Terra_Battlerod.png]]
+
+Can catch Terra crates from any body of water.
+
+Recipe: Edge Battle Rod, Hallowed Battle Rod, 3 Broken Hero Swords @ Mythril/Orichalcum Anvil
+
+The recipe is expensive, but if you have the materials, it is worth it. It has a very big base Damage with only 3 bobs (150 damage each) and half second bobs, totaling 300 DPS per bobber. It also shoots projectiles that deal the same base damage when on water, and are slightly homing. Overall, one of the best rods, if it were not for the difficulty of getting one.
+
+# Post Moon Lord #
+
+Note: Post Moon Lord Battle rods may seem a bit overpowered, but were in fact balanced using Thorium and Calamity Mod. They are still a bit overpowered for just after moon lord, but by the time your reach Yharon or Devourer of Gods, it balances out.
+
+## [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Rods/PostMoonLord/NebulaBattlerod.png]] Nebula Battle Rod [[https://github.com/JPANv2/UnuBattleRods/blob/master/Projectiles/Bobbers/PostMoonLord/NebulaBobber.png]] ##
+[[https://github.com/JPANv2/UnuBattleRods/blob/master/wiki_images/Battlerods/Post%20Moon%20Lord%20Rods/Nebula_Battlerod.png]]
+
+Can catch Luminite Crates in any body of water.
+
+Recipe: 10 Luminite Bars, 8 Nebula Fragments, 5 Cobweb @ Ancient Manipulator
+
+This rod will generate nebula pickups while in water or stuck to an enemy. This is very useful in a Multiplayer setting, and moderately useful in a single player setting. Considering what the other 3 Lunar rods do, this one is the weakest of the bunch.
+
+## [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Rods/PostMoonLord/StardustBattlerod.png]] Stardust Battle Rod [[https://github.com/JPANv2/UnuBattleRods/blob/master/Projectiles/Bobbers/PostMoonLord/StardustBobber.png]] ##
+[[https://github.com/JPANv2/UnuBattleRods/blob/master/wiki_images/Battlerods/Post%20Moon%20Lord%20Rods/Stardust_Battlerod.png]]
+
+Can catch Luminite Crates in any body of water.
+
+Recipe: 10 Luminite Bars, 8 Stardust Fragments, 5 Cobweb @ Ancient Manipulator
+
+This rod is the best for fishing for Luminite. It also spawns two stardust cell minions on swing, meaning they will stick around even if you switch for a better combat rod, making it useful in most combat situations. These minions don't count towards the minion total, so feel free to summon other minions to complement them.
+
+## [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Rods/PostMoonLord/VortexBattlerod.png]] Vortex Battle Rod [[https://github.com/JPANv2/UnuBattleRods/blob/master/Projectiles/Bobbers/PostMoonLord/VortexBobber.png]] ##
+[[https://github.com/JPANv2/UnuBattleRods/blob/master/wiki_images/Battlerods/Post%20Moon%20Lord%20Rods/Vortex_Battlerod.png]]
+
+Can catch Luminite Crates in any body of water.
+
+Recipe: 10 Luminite Bars, 8 Vortex Fragments, 5 Cobweb @ Ancient Manipulator
+
+This rod is awesome for crowd control. While wet or stuck to enemies, it will periodically shoot chlorophyte bullets in random directions, which will then home in on nearby enemies. It is also the fastest Rod, with 1/6 of a second bobs, making it a very good damage dealer.
+
+## [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Rods/PostMoonLord/SolarBattlerod.png]] Solar Battle Rod [[https://github.com/JPANv2/UnuBattleRods/blob/master/Projectiles/Bobbers/PostMoonLord/SolarBobber.png]] ##
+[[https://github.com/JPANv2/UnuBattleRods/blob/master/wiki_images/Battlerods/Post%20Moon%20Lord%20Rods/Solar_Battlerod.png]]
+
+Can catch Luminite Crates in any liquid. Can Fish in Lava.
+
+Recipe: 10 Luminite Bars, 8 Solar Fragments, 5 Cobweb @ Ancient Manipulator
+
+The Solar Battlerod is the strongest of the 4 lunar Battle Rods. How strong? Unusacies' extremely modded run with (including others) Thorium, Spirit, Tremor and Calamity managed to defeat all bosses (including Supreme Calamitas) with it. No need for another, stronger rod. Just this one. It also inflicts Solar Fire, the second debuff introduced by this mod, on the enemy attached and an area around it. Solar Fire is much stronger than Frost Fire, and makes the minimum hit deal 6 damage. If you don't plan on getting any more rods after Moon Lord, make this your choice.
+
+## [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Rods/PostMoonLord/FractaliteBattlerod.png]] Fractalite Battle Rod [[https://github.com/JPANv2/UnuBattleRods/blob/master/Projectiles/Bobbers/PostMoonLord/FractaliteBobber.png]] ##
+[[https://github.com/JPANv2/UnuBattleRods/blob/master/wiki_images/Battlerods/Post%20Moon%20Lord%20Rods/Fractalite_Battlerod.png]]
+
+Can catch Luminite Crates in water.
+
+Recipe: One of each Lunar Battle Rod, 8 Fractalite Bars, 5 Cobweb @ Ancient Manipulator
+
+The best rod you will most likely get your hands on (without the extra trouble for the next one), this rod inflicts Solar Fire, shoots Chlorophyte Bullets, is very fast and hits the same base damage as the strongest Lunar Rod. It is very expensive to make, but if you take the time (and have mods that expand post-Moonlord content) it is worth it.
+
+## [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Rods/PostMoonLord/RodContainmentUnit.png]] Rod Containment Unit [[https://github.com/JPANv2/UnuBattleRods/blob/master/Projectiles/Bobbers/PostMoonLord/RodContainmentUnitBobber.png]] ##
+[[https://github.com/JPANv2/UnuBattleRods/blob/master/wiki_images/Battlerods/Post%20Moon%20Lord%20Rods/RodContainmentUnit.png]]
+
+Recipe: One of each Battle Rod that wasn't used in making another Battle Rod and 5 Cobweb @ Ancient Manipulator
+
+This is it, the final Battle Rod. Fittingly it is a very powerful one. It is the fastest, highest damage rod with a special effect that damages anyone foolish enough to go near it. It is, however, very hard to make, as it relies on at least two Boss Drops, and several hundred souls. But, with a good enough rod, you should be able to get them all if you so wish. If so, good luck!
