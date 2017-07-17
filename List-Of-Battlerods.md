@@ -81,9 +81,9 @@ This is one of the best Battle Rods available for most of early game, capable of
 ## [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Rods/NormalMode/CorruptBattlerod.png]] Corrupt Battle Rod [[https://github.com/JPANv2/UnuBattleRods/blob/master/Projectiles/Bobbers/NormalMode/CorruptBobber.png]] ##
 [[https://github.com/JPANv2/UnuBattleRods/blob/master/wiki_images/Battlerods/Normal%20Mode%20Rods/Corrupt_Battlerod.png]]
 
-Recipe: 10 Demonite Bars, 2 Shadow Scales ,5 Cobweb @ Anvil
-
 Can catch Corrupt crates (from this mod) in any body of water.
+
+Recipe: 10 Demonite Bars, 2 Shadow Scales ,5 Cobweb @ Anvil
 
 Its special effect is converting ~10% of damage dealt into Mana, which could be useful if using magic or had access to one of the Mana Shield Shafts or Mana Reels. But at the point in the game it is located, it is not that useful. Specially because you need to attempt one Eater of Worlds. Corrupt crates do drop shadow scales, so it could be useful to get enough to make a Demonite pickaxe without having to beat the worm.
 
@@ -147,3 +147,104 @@ Cannot be crafted. Can be obtained with 1/3 chance from the Queen Bee
 This is the best pre-hardmode Battle Rod. Not only it has the highest, single-bob damage for all the pre-hardmode rods, it also shoot bees with damage based on bee damage increasing acessories. The fact that it shoots bees when idle and when attached makes all the difference against hordes of enemies (such as the Goblin Invasion) and multi-part bosses (such as the Eater of Worlds, Brain of Cthulhu and even the Wall of Flesh). As such, it is worth defeating one or three Queen Bees to try and get one.
 
 # Hardmode #
+## [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Rods/HardMode/CobaltBattlerod.png]] Cobalt Battle Rod [[https://github.com/JPANv2/UnuBattleRods/blob/master/Projectiles/Bobbers/HardMode/CobaltBobber.png]] ##
+[[https://github.com/JPANv2/UnuBattleRods/blob/master/wiki_images/Battlerods/Hard%20Mode%20Rods/Cobalt_Battlerod.png]]
+
+Recipe: 12 Cobalt Bars, 5 Cobweb @ Anvil
+
+The first Hardmode Battle Rod, not much to say about it. If you saved up your crates to hardmode (or take some time off to catch a few), you should be able to skip directly to Adamantite/Titanium, which are much better.
+
+## [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Rods/HardMode/PalladiumBattlerod.png]] Palladium Battle Rod [[https://github.com/JPANv2/UnuBattleRods/blob/master/Projectiles/Bobbers/HardMode/PalladiumBobber.png]] ##
+[[https://github.com/JPANv2/UnuBattleRods/blob/master/wiki_images/Battlerods/Hard%20Mode%20Rods/Palladium_Battlerod.png]]
+
+Recipe: 12 Palladium Bars, 5 Cobweb @ Anvil
+
+Pretty much the same deal with Cobalt. If you have a good rod from earlier, there is no need to start with this one. They are an upgrade to most pre-hardmode rods, but adamantite/titanium is just around the corner.
+
+## [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Rods/HardMode/MythrilBattlerod.png]] Mythril Battle Rod [[https://github.com/JPANv2/UnuBattleRods/blob/master/Projectiles/Bobbers/HardMode/MythrilBobber.png]] ##
+[[https://github.com/JPANv2/UnuBattleRods/blob/master/wiki_images/Battlerods/Hard%20Mode%20Rods/Mythril_Battlerod.png]]
+
+Recipe: 12 Mythril Bars, 5 Cobweb @ Mythril/Orichalcum Anvil
+
+The first rod built using the Hardmode anvil. Unless you are mining the ore as you go and have plenty of Mythril, I wouldn't bother just yet.
+
+## [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Rods/HardMode/OrichalcumBattlerod.png]] Orichalcum Battle Rod [[https://github.com/JPANv2/UnuBattleRods/blob/master/Projectiles/Bobbers/HardMode/OrichalcumBobber.png]] ##
+[[https://github.com/JPANv2/UnuBattleRods/blob/master/wiki_images/Battlerods/Hard%20Mode%20Rods/Orichalcum_Battlerod.png]]
+
+Recipe: 12 Orichalcum Bars, 5 Cobweb @ Mythril/Orichalcum Anvil
+
+This one has a special effect, even if just cosmetic. When fishing, pink petals spawn around the bobber and float down. Other than that, this is an ok rod if you only have Orichalcum.
+
+
+## [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Rods/HardMode/AdamantiteBattlerod.png]] Adamantite Battle Rod [[https://github.com/JPANv2/UnuBattleRods/blob/master/Projectiles/Bobbers/HardMode/AdamantiteBobber.png]] ##
+[[https://github.com/JPANv2/UnuBattleRods/blob/master/wiki_images/Battlerods/Hard%20Mode%20Rods/Adamantite_Battlerod.png]]
+
+Recipe: 12 Adamantite Bars, 5 Cobweb @ Mythril/Orichalcum Anvil
+
+If you've been playing as a fisherman, this is the next rod to get. It has good damage, even if it does have an extra bobber, making short work of most early hardmode enemies.
+
+## [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Rods/HardMode/TitaniumBattlerod.png]] Titanium Battle Rod [[https://github.com/JPANv2/UnuBattleRods/blob/master/Projectiles/Bobbers/HardMode/TitaniumBobber.png]] ##
+[[https://github.com/JPANv2/UnuBattleRods/blob/master/wiki_images/Battlerods/Hard%20Mode%20Rods/Titanium_Battlerod.png]]
+
+Recipe: 12 Titanium Bars, 5 Cobweb @ Mythril/Orichalcum Anvil
+
+The best hardmode Ore Rod, it is a bit more expensive than the Adamantite one in terms of ore (Titanium takes 6 ores, Adamantite takes 5) for not much gain. If you have some Titanium lying around after upgrading the Forge, go for it. If not, Adamantite is much cheaper and comes from the same crates.
+
+## [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Rods/HardMode/EvilRodOfDarkness.png]] Evil Rod Of Darkness [[https://github.com/JPANv2/UnuBattleRods/blob/master/Projectiles/Bobbers/HardMode/EvilRodOfDarknessBobber.png]] ##
+[[https://github.com/JPANv2/UnuBattleRods/blob/master/wiki_images/Battlerods/Hard%20Mode%20Rods/EvilRodOfDarkness.png]]
+
+Can catch Corrupt crates (from this mod) and Soul Crates in any body of water.
+
+Recipe: All three tiers of Hardmode ore Battle Rods (or their ingredients), 50 Shadow scales, 5 Cobweb @ Mythril/Orichalcum Anvil
+
+This is a direct upgrade from an Adamantite/Titanium Battle Rod, so it's worth getting just from that. It is not as useful as the Frost Battle Rod, unless you started using Mana Reels and Mana Shield Shafts, as it has the same mana syphon percentage than its pre-hardmode mode counterpart.
+
+## [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Rods/HardMode/EvilRodOfBlood.png]] Evil Rod Of Blood [[https://github.com/JPANv2/UnuBattleRods/blob/master/Projectiles/Bobbers/HardMode/EvilRodOfBloodBobber.png]] ##
+[[https://github.com/JPANv2/UnuBattleRods/blob/master/wiki_images/Battlerods/Hard%20Mode%20Rods/EvilRodOfBlood.png]]
+
+Can catch Crimson crates (from this mod) and Soul Crates in any body of water.
+
+Recipe: All three tiers of Hardmode ore Battle Rods (or their ingredients), 50 Tissue Samples, 5 Cobweb @ Mythril/Orichalcum Anvil
+
+Just as the Crimson Rod before it, this has a Life steal that compliments well fighting in hardmode. It is perhaps even stronger than the Frost Battle Rod thanks to that, and easier to get to boot. This one should make you hold your own against the mechanical bosses.
+
+
+## [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Rods/HardMode/FrostBattlerod.png]] Frost Battle Rod [[https://github.com/JPANv2/UnuBattleRods/blob/master/Projectiles/Bobbers/HardMode/FrostBobber.png]] ##
+[[https://github.com/JPANv2/UnuBattleRods/blob/master/wiki_images/Battlerods/Hard%20Mode%20Rods/Frost_Battlerod.png]]
+
+Recipe: 12 Adamantite/Titanium Bars, 1 Frost Core, 5 Cobweb @ Mythril/Orichalcum Anvil
+
+This rod has one of the two special debuffs introduced in this mod, the Frost Fire debuff. It will burn any enemy, just like cursed flame, and increase the minimum damage dealt to 5. This makes this rod useful even if a bit expensive. 
+
+## [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Rods/HardMode/ForbiddenBattlerod.png]] Forbidden Battle Rod [[https://github.com/JPANv2/UnuBattleRods/blob/master/Projectiles/Bobbers/HardMode/ForbiddenBobber.png]] ##
+[[https://github.com/JPANv2/UnuBattleRods/blob/master/wiki_images/Battlerods/Hard%20Mode%20Rods/Forbidden_Battlerod.png]]
+
+Recipe: 12 Adamantite/Titanium Bars, 1 Forbidden Fragment, 5 Cobweb @ Mythril/Orichalcum Anvil
+
+This rod creates 3 Sandnados when idle in water. That's about it, really. It's cool, but not really worth it unless you have Forbidden Fragments lying around.
+
+## [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Rods/HardMode/HallowedBattlerod.png]] Hallowed Battle Rod [[https://github.com/JPANv2/UnuBattleRods/blob/master/Projectiles/Bobbers/HardMode/HallowedBobber.png]] ##
+[[https://github.com/JPANv2/UnuBattleRods/blob/master/wiki_images/Battlerods/Hard%20Mode%20Rods/Hallowed_Battlerod.png]]
+
+Can catch Hallowed crates (from this mod) in any body of water.
+
+Recipe: 12 Hallowed Bars, 1 from each Boss Soul, 5 Cobweb @ Mythril/Orichalcum Anvil
+
+This rod does double damage vs bosses. It also has a very high base attack. If combined with an Omnilure, you can do serious damage per bob on most hardmode bosses. I recommend this rod to fight plantera and golem (if you can't get your hands on a Lifeforce Battlerod by then). Also, if you wish to make the ultimate rod of this mod, you will need two of them, even if they don't appear in the recipe.
+
+## [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Rods/HardMode/HardTriadBattlerod.png]] Hard Triad Battle Rod [[https://github.com/JPANv2/UnuBattleRods/blob/master/Projectiles/Bobbers/HardMode/HardTriadBobber.png]] ##
+[[https://github.com/JPANv2/UnuBattleRods/blob/master/wiki_images/Battlerods/Hard%20Mode%20Rods/HardTriad_Battlerod.png]]
+
+Recipe: 1 Frost, 1 Forbidden and 1 Hallowed Battlerods, 2 Frost Cores, 2 Forbidden Fragments, 1 Energy Amalgamate, 5 Cobweb @ Mythril/Orichalcum Anvil
+
+This rod does double damage vs regular enemies, 1.2x vs bosses, inflicts Frost Fire and creates Sandnados. It is a good rod, but, oh, the price... Getting the Frost Cores and Forbidden Fragments is a pain, but the real shame lies with the Energy Amalgamate, which requires Ectoplasm to do, forcing it to be post-plantera. By that time, other, more lively rods take its place as more useful than most.
+
+## [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Rods/HardMode/SpookyBattlerod.png]] Spooky Battle Rod [[https://github.com/JPANv2/UnuBattleRods/blob/master/Projectiles/Bobbers/HardMode/SpookyBobber.png]] ##
+[[https://github.com/JPANv2/UnuBattleRods/blob/master/wiki_images/Battlerods/Hard%20Mode%20Rods/Spooky_Battlerod.png]]
+
+Can catch Spooky crates in any body of water.
+
+Recipe: 250 Spooky Wood, 5 Cobweb @ Mythril/Orichalcum Anvil
+
+This rod shoots bats when wet, meaning it is good for crowd control. It only has one bobber, meaning its entire 150 base damage goes towards that. However, by the time you get this (unless a Pumpkin Moon occurs before getting hallowed by some mod) it is outclassed by any other rod. It is the only rod that can catch Spooky crates, which contain many goodies from the Pumpkin Moon Event, so there's that at least.
+
