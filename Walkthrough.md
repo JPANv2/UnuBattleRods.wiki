@@ -125,7 +125,7 @@ Plantera is a simple enough boss. Use your Hallowed Battle Rod to stick to the b
 
 Afterwards, you can just go directly to Golem, but because we need stuff from the dungeon and both the Chlorophyte armor and Fishing Knives damage the Cultists as you enter, it is better to go there before they spawn.
 
-You can now get shroomite and ectoplasm. Try to get enough of them and make a Shroomite Battle Rod and a Spectre Battle Rod, and use the Spectre Battle Rod to fish for Soul Crates. You will need enough for at least 8 Energy Amalgamate. Use those Energy Amalgamate to make a Lifeforce Battle Rod and upgrade your Fishing Rod to Blazing, which inflicts Solar Fire Debuff on hit enemies as well as damage then.
+You can now get shroomite and ectoplasm. Try to get enough of them and make a Shroomite Battle Rod and a Spectre Battle Rod, and use the Spectre Battle Rod to fish for Soul Crates. You will need enough for at least 8 Energy Amalgamate. Use those Energy Amalgamate to make a Lifeforce Battle Rod and upgrade your Fishing Knife to Blazing, which inflicts Solar Fire Debuff on hit enemies as well as damage then.
 
 ### Golem ###
 Golem is another easy fight. Hit the head, dodge the fists and lasers, then recast to hit the body when it enters phase 2.
