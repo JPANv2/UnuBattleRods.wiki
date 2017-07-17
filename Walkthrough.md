@@ -156,7 +156,16 @@ Target the top eye first. When the moon lord closes the eye, keep the bobber the
 After the top eye is gone, you will need to manually remove the bob by right-Clicking. Then target one of its hands, and when that one is finished, remove the bob again and target the other. Each time you change targets your bob escalation bonus gets reset, so it will take approximately the same time to kill each of them. Then, finally, target the core. While all that happens, remember that you can quick heal and buff without changing weapons, keeping the bobber out.
 
 # Post Moon Lord #
-This guide will not go into detail into the mod world of Post Moon Lord content. 
-Craft one Stardust Battle Rod and go fishing for Luminite crates. These crates contain Luminite ore and pillar fragments, as well as a chance for Moon Lord drops. Gather enough luminite to make one of each remaining Lunar rod. Then, fish for some more Soul Crates and Luminite crates in order to get enough materials to make Fractalite Bars. Use those materials to craft a Vampiric Wire, Fractalite Battle Rod and the Fractalite Fishing Knife.
+This guide will not go into detail into the mod world of Post Moon Lord content.
+ 
+What we recommend is: 
+* Craft one Stardust Battle Rod and go fishing for Luminite crates. 
+  * These crates contain Luminite ore and pillar fragments, as well as a chance for Moon Lord drops. 
+* Gather enough luminite and fragments to make one of each remaining Lunar rod.
+* Fish for some more Soul Crates and Luminite crates in order to get enough materials to make Fractalite Bars. 
+* Use the Fractalite Bars to make: 
+  * Vampiric Wire;
+  * Fractalite Battle Rod; 
+  * Fractalite Fishing Knife.
 
-From here on out, it's up to you to fight the challenges of your modded terraria.
+From here on out, it's up to you to fo figure our how to fight the challenges of your modded terraria.
