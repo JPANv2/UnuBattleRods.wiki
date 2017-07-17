@@ -307,7 +307,7 @@ This is the rod I've been mentioning as the one of the best pre-moonlord rods. I
 
 Cannot be crafted. Can only be obtained as a drop from Duke Fishron, with 1/5 chances.
 
-This rod is a direct upgrade to the Shroomite one. More damage, more speed... Too bad it's so rare, and slightly outclassed by the general utility of the Lifeforce Rod.
+This rod is a direct upgrade to the Shroomite one. More damage, more speed, bubbles instead of mushrooms... Too bad it's so rare, and slightly outclassed by the general utility of the Lifeforce Rod.
 
 ## [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Rods/HardMode/TerraBattlerod.png]] Terra Battle Rod [[https://github.com/JPANv2/UnuBattleRods/blob/master/Projectiles/Bobbers/HardMode/TerraBobber.png]] ##
 [[https://github.com/JPANv2/UnuBattleRods/blob/master/wiki_images/Battlerods/Hard%20Mode%20Rods/Terra_Battlerod.png]]
