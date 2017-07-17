@@ -1,15 +1,15 @@
 # Materials
 This mod currently adds 3 new materials, one pre-hardmode, one post plantera and one post moon lord.
 
-### Star Mix ###
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Materials/StarMix.png]] Star Mix ###
 * Crafted with 20 gel and one fallen star.
 * It's useful throughout the run, for both one Battlerod and multiple acessories.
 
-### Energy Amalgamate ### 
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Materials/EnergyAmalgamate.png]] Energy Amalgamate ### 
 * Crafted with 25 of both Souls of Night and Light, 15 Souls of Flight, 5 of each boss soul and 2 Ectoplasm.
 * It's used for a couple of post-plantera Battlerods, accessories and the next material.
 
-### Fractalite Bars ### 
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Materials/FractaliteBar.png]] Fractalite Bars ### 
 * Crafted with one Energy Amalgamate, 10 of each pillar fragment, 5 Hallowed Bars and 5 Luminite Bars. 
 * It's used to craft the most powerful items in this mod (one post-moonlord Battlerod and some accessories).
 
@@ -18,7 +18,7 @@ This mod adds 5 Potions, 4 related with bob Escalation and one about bob speed. 
 
 ## Bob speed potions ##
 
-### Bob Speeding Potion ###
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Potions/BobSpeedingPotion.png]] Bob Speeding Potion ###
 * Increases bob speed by 25%
 * Crafted with one Bottled Water, 2 Waterleaf, 5 Palm wood and one coral at a bottle/alchemy station.
 * Very useful in early game, but still useful even with the faster rods.
@@ -26,21 +26,21 @@ This mod adds 5 Potions, 4 related with bob Escalation and one about bob speed. 
 ## Bob Escalation Potions ##
 All of these Potions stack, so the maximum bob escalation bonus is 15% per second up to 10200% (680 seconds, or 11 minutes and 20 seconds), but it should be impossible to reach due to the buff durations.
 
-### Bob Escalation Potion ###
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Potions/BobEscalationPotion.png]] Bob Escalation Potion ###
 * Increases bob escalation bonus by 2%
 * Crafted with one Bottled Water, 1 daybloom, 1 Moonglow and 1 Tuna at a bottle/alchemy station.
 
-### Faster Escalation Potion ###
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Potions/FasterEscalationPotion.png]] Faster Escalation Potion ###
 * Increases bob escalation bonus by 5%
 * Crafted with one Bottled Water, 1 daybloom, 1 Moonglow and 5 Salmon at a bottle/alchemy station.
 * Salmon is very common catch, but can only be caught in the purity/forest biome with over 1000 water tiles in the pond, so usually you will have to build the pond yourself.
 
-### Further Escalation Potion ###
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Potions/FurtherEscalationPotion.png]] Further Escalation Potion ###
 * Increases bob escalation maximum by 200%
 * Crafted with one Bottled Water, 1 daybloom, 1 Moonglow and 1 of any Jellyfish Bait at a bottle/alchemy station.
 * That is a maximum of 300% total with this potion alone
 
-### Maximum Escalation Potion ###
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Potions/MaximumEscalationPotion.png]] Maximum Escalation Potion ###
 * Increases bob escalation bonus by 8% and maximum by 9900%
 * Crafted with one each escalation potion and 1 Golden Carp at a bottle/alchemy station.
 * This potion is very hard to do, so it should be saved for very difficult Mod Bosses such as the ones added by Calamity Mod.
