@@ -95,7 +95,7 @@ Accessories meant to redirect your damage to somewhere else, or try and eliminat
 * Damage is deducted from mana while you have enough mana. If not, it will absorb as much damage into mana as it can.
 * Mana deduction takes into account defense, but not endurance, so value may be a little higher than expected.
 
-### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Accessories/Shafts/StrongerShieldShaft.png]] Stronger Mana Shield Shaft ###
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Accessories/Shafts/StrongerManaShieldShaft.png]] Stronger Mana Shield Shaft ###
 * 30% damage is deducted from your mana instead.
 * Crafted with a Mana Shield Shaft and 2 Energy Amalgamates at a Tinkerer's Workbench.
 
@@ -111,15 +111,15 @@ Accessories meant to redirect your damage to somewhere else, or try and eliminat
 ## Reels ###
 Accessories that provide Bob Escalation damage bonus. Currently, only magic-costing Mana escalation bonus reels exist. Only one can be equipped at a time.
 
-### Mana Escalation Reel ###
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Accessories/Other/ManaEscalationReel.png]] Mana Escalation Reel ###
 * Gives 2% escalation bonus at the cost of 8 mana per second.
 * Crafted with 15 Demonite/Crimtane, 5 Star Mix and 5 Bob Escalation Potions at a Tinkerer's Workbench.
 
-### Stronger Mana Escalation Reel ###
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Accessories/Other/StrongerManaEscalationReel.png]] Stronger Mana Escalation Reel ###
 * Gives 7% escalation bonus at the cost of 16 mana per second.
 * Crafted with one Mana Escalation Reel and 2 Energy Amalgamates at a Tinkerer's Workbench.
 
-### Maximum Mana Escalation Reel ###
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Accessories/Other/MaximumManaEscalationReel.png]] Maximum Mana Escalation Reel ###
 * Gives 12% escalation bonus to a maximum of 300% at the cost of 32 mana per second.
 * Crafted with one Stronger Mana Escalation Reel and 2 Fractalite Bars at a Tinkerer's Workbench.
 
@@ -214,19 +214,19 @@ Another loose collection of vaguely related items, they are mostly oriented to i
 ## Other Accessories ##
 There are some accessories that are not categorized in the above categories.
 
-### Bob Scope ###
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Accessories/Other/BobScope.png]] Bob Scope ###
 * Tries to send all your bobbers where you are aiming.
 * Crafted with 8 gold/platinum and 2 lenses at any anvil.
 
-### Bob Accelerator ###
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Accessories/Other/BobAccelerator.png]] Bob Accelerator ###
 * Increases casting speed, allowing the bobbers to fly farther.
 * Crafted with 10 gold/platinum and 10 wire at any anvil.
 
-### Discardable Bobs ###
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Accessories/Other/DiscardableBobs.png]] Discardable Bobs ###
 * Allows you to Right-click to destroy the Bobbers immediately, allowing you to recast faster.
 * Crafted with 8 cobweb at the workbench.
 
-### Faster Fishing Kit ###
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Accessories/Other/FasterFishingKit.png]] Faster Fishing Kit ###
 * Makes the above three effects.
 * Created with the above three accessories at a Tinkerer's Workbench.
 * While they can be equipped at the same time, their effects won't stack.
