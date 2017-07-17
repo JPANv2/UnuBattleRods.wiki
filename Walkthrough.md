@@ -1,5 +1,7 @@
 This page presents suggestions on battle rod progression and boss order, mostly for the vanilla game bosses.
 
+General tip: If you need to heal or buff yourself during the fight, using the hotkeys will not break the fishing line, and as such you can keep attacking away with your rod.
+
 # Early Game #
 Start by collecting as much cobweb as you can find, as you need it for pretty much every Battle Rod and lures, and for some other accessories. While you do that, collect as many ores and Life Crystals as you can. Find as many hooks as you can, not for a grappling hook, but for Lures and Hook accessories. Try to make a Gold/Platinum Battle Rod as soon as possible. This will be your main weapons for the early game. Alternatively, if you get some bombs (and the Demolitionist), you can go ahead and blow up one shadow orb/heart to try and spawn a meteorite and go for the Meteor Battle Rod instead. Also craft a Wooden Fishing Knife
 
@@ -42,7 +44,7 @@ The biggest problem with the arms is that they get in the way when you are tryin
 
 The strategy is to target the head and then reel in as much as possible without breaking the line. As skeletron usually goes towards you, you should only stop reeling when you need to dodge for some reason. Targeting the head is easier said than done, however, as the hands tend to move towards you (and your bobber) and get stuck there. 
 
-You can also kill the hands first, if you want.
+You can also kill the hands first, if you want. Even in Expert mode, the head takes enough damage to die without dragging the fight for too long.
 
 When you finish, you have access to the Dungeon, where you can find a Dungeon Battle Rod, which is good if you do not have a Bee one.
 
@@ -76,11 +78,85 @@ Use a Bee or Star Mix Battle Rod for this fight. Dungeon Battle rod is not recom
 Just aim for the Big mouth (getting closer to avoid sticking it to the little mouths instead), and walk slightly farther than the Hungry's range. Do not bother reeling, as that would put you dangerously close to the litte mouth army. 
 
 Compared to BoC/EoW, this battle is a cake walk. Be sure you're ready for Hardmode before beginning the battle. You should have: 
-Bee / Star Mix / Hellstone Battle Rod
-Molten Armor
-Wooden Fishing Knife
-Omnilure (or material to make one ASAP)
-Wormicide (or materials to make one for the Destroyer)
-Extra Lures or higher (not required, but nice to have)
+* Bee/ Star Mix / Hellstone Battle Rod
+* Molten Armor
+* Wooden Fishing Knife
+* Omnilure (or material to make one ASAP)
+* Wormicide (or materials to make one for the Destroyer)
+* Extra Lures or higher (not required, but nice to have; for fishing only)
 
 # Hard mode #
+Just before Hard Mode, or during the first few days of Hard Mode, focus on fishing Crates. Vanilla crates provide hardmode ores (Wooden Crate) or Bars (Iron and Golden Crates), while crates from this mod provide you hardmode ores and with other useful items. I would recommend fishing up Crimson / Corrupt crates, as they provide Tissue Samples/Shadow scales to build the Evil Rods. Crimson is preferred, but if not available, Corrupt will do until it rains.
+
+Get the Hardmode anvil and forge, and then make at least 12 of each tier of hardmode bar. Then, using the tissue samples/ shadow scales, make one of the Evil Rods. Then, aim for making some armor (titanium would be nice). 
+
+Next, get some cobalt and starmix to upgrade your Fishing Knife to a Professional one. It has increased range, damage and speed, making it a good investment.
+
+IF you have a Evil Rod of Blood, you're all set for the Mechanical Bosses. If not, when it rains, go to the Snow biome and find an Ice Golem. Kill it to obtain a Frost Core. Make a Frost Battle Rod and use it on the upcoming fights.
+
+Try also to get some wings and, if you haven't, max out your life.
+
+### The Twins ###
+This fight will be the easiest of the three, but that does not mean it's easy. It all depends on how well you can dodge the attacks mid-air.
+
+Latch onto Spazmatism, and focus on it for as long as it lives. Reel carefully when its not moving much, but keep your distance from it, specially when he enters its second phase.
+
+After its dead, go all out on the other one. Its most dangerous attack, the laser barrage, only appears on its second phase, so until then, reel away.
+
+### Skeletron Prime ###
+This fight may be easy or hard, depending on how prepared you are. Build some platforms high enough in the air that its grenade explosions won't hit you, and keep dodging its attacks while focusing on its head. Just like the original Skeletron, hitting the head is easier said than done, as its arms have a tendency to pick up the bobber/s.
+
+After you hit the head, just keep dodging and healing as necessary, and you should be fine to the end.
+
+### Destroyer ###
+Just like any worm boss, equip the Wormicide for maximum damage. In fact, without the wormicide, this battle can stretch out to morning, so make sure you have one before summoning this boss. Using the Omnilure and a Bob Speeding potion will also help with the time constraint.
+
+This boss has a nasty habit of dropping below where your bobber despawns, making it that you have to hit it multiple times and reducing the use of a bob escalation potion. It will also spawn probes every time you damage a part enough, so the less different parts you target, the less probes you have to worry about.
+
+Target one specific part of its body (usually towards the middle, as it despawns bobbers the least), Reel as much as you can and try to keep from being trapped beneath the Destroyer. Using an elevated platform to avoid that will greatly increase bobber despawn rate, so try to fight it in the ground and fly away from danger when it rises.
+
+### Preparations for Plantera ###
+Use the souls you got from the mechanical bosses to craft a Pickaxe Axe and a Hallowed Battle Rod. This rod is the best for fighting the next two bosses, as it has a 2x damage vs Bosses property. For general use, it's also a good rod, but if you have the Evil Rod of Blood, use that one instead.
+
+Mine enough Chlorophyte to make a Chlorophyte Battle Rod. You will not be using it for fighting, but for fishing. Fish as many Chlorophyte crates as you can (at least until you have enough for both 16 Shroomite Bars and 16 Spectre Bars). If you want, you can also build a Chlorophyte Armor.
+
+### Plantera ###
+Plantera is a simple enough boss. Use your Hallowed Battle Rod to stick to the bulb and then run laps (and fly) around it. The transition to the second phase does not break your line, so just keep on dodging.
+
+Afterwards, you can just go directly to Golem, but because we need stuff from the dungeon and both the Chlorophyte armor and Fishing Knives damage the Cultists as you enter, it is better to go there before they spawn.
+
+You can now get shroomite and ectoplasm. Try to get enough of them and make a Shroomite Battle Rod and a Spectre Battle Rod, and use the Spectre Battle Rod to fish for Soul Crates. You will need enough for at least 8 Energy Amalgamate. Use those Energy Amalgamate to make a Lifeforce Battle Rod and upgrade your Fishing Rod to Blazing, which inflicts Solar Fire Debuff on hit enemies as well as damage then.
+
+### Golem ###
+Golem is another easy fight. Hit the head, dodge the fists and lasers, then recast to hit the body when it enters phase 2.
+
+### Duke Fishron ###
+WARNING: Trying to summon a Duke Fishron by fishing with multiple Bobbers will spend more than one Truffle Worm if you have it. Use the Omnilure to avoid that.
+
+Duke Fishron fight is a tough one, even if the strategy is the same as before: stick a bobber to him, and dodge its attacks as much as possible. Several of its attacks are very hard to avoid, making it that you have to tank damage to be able to succeed. Luckily, the Lifeforce Battle Rod has life steal, making it much more easier to tank the damage.
+
+### Preparation for the Pillars ###
+Build a Beetle Battle Rod for the sticky situations when you are surrounded by enemies, and build either Beetle or Shroomite Armor (if you have other damage increasing stats, choose the appropriate armor to that damage bonus to maximize Fishing Damage).
+
+### Lunatic Cultist ###
+The cultist is an easy fight with the Lifeforce Battle Rod. Remember that teleporting does not destroy the bobber, so if you attach it once, it will remain there for the duration. Bobs do not do damage during invincibility periods, so this battle can take a while longer if it decides to use the attack that makes him invincible. On the other hand, you never need to worry about hitting the wrong phantom cultist, as the bobber will always stick to the real deal.
+
+### Lunar Pillars ###
+The basic process for all the pillars is the same: target the healthiest enemy, stick a bob to it, kill it, repeat. If you are getting swamped, close yourself in a small space, cast the Beetle Battle Rod and watch as everyone gets damaged. In the end, when the shield is down, target the Pillar with your Lifeforce Battle Rod, and kill it as you recover health.
+
+While the theory is easy, the practice is much harder. Depending on the pillar, all testers suffered one or more deaths due to being swamped. Not to mean Hardcore Battle Rods is not possible, but it is definitely above our skill level.
+
+### Moon Lord ###
+The final battle, and one of the hardest. Lifeforce's healing ability is not very useful when it is constantly being taken away by Moon Bite, but it is still the best alternative because some healing is better than no healing.
+
+For this battle, potions are highly recommended, as well as the Urgency Bob Speeder and the Faster Fishing kit.
+
+Target the top eye first. When the moon lord closes the eye, keep the bobber there. It will damage it as soon as it comes out, and if you are using bob escalation, it will accrue bonus damage even when it's not doing any damage.
+
+After the top eye is gone, you will need to manually remove the bob by right-Clicking. Then target one of its hands, and when that one is finished, remove the bob again and target the other. Each time you change targets your bob escalation bonus gets reset, so it will take approximately the same time to kill each of them. Then, finally, target the core. While all that happens, remember that you can quick heal and buff without changing weapons, keeping the bobber out.
+
+# Post Moon Lord #
+This guide will not go into detail into the mod world of Post Moon Lord content. 
+Craft one Stardust Battle Rod and go fishing for Luminite crates. These crates contain Luminite ore and pillar fragments, as well as a chance for Moon Lord drops. Gather enough luminite to make one of each remaining Lunar rod. Then, fish for some more Soul Crates and Luminite crates in order to get enough materials to make Fractalite Bars. Use those materials to craft a Vampiric Wire, Fractalite Battle Rod and the Fractalite Fishing Knife.
+
+From here on out, it's up to you to fight the challenges of your modded terraria.
