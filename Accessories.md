@@ -126,39 +126,39 @@ Accessories that provide Bob Escalation damage bonus. Currently, only magic-cost
 ## Wires ##
 A "Loose" collection of accessories that cause a variety of different effects. Most wires can be stacked with one another.
 
-### Hookshot Wire ###
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Accessories/Wires/HookshotWire.png]] Hookshot Wire ###
 * When reeling, always go towards the target.
 * Crafted with 25 cobweb at a Workbench.
 
-### Titan Wire ###
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Accessories/Wires/TitanWire.png]] Titan Wire ###
 * When reeling, the target is always moved towards you, and your fishing line never breaks.
 * Crafted with a High Test Fishing Line and 15 Titanium/Adamantite at a Tinkerer's Workbench.
 
-### Link Cable ###
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Accessories/Wires/LinkCable.png]] Link Cable ###
 * Damage dealt increases based on the number of enemies hooked.
 * Crafted with 25 Wire and 10 Gold/Platinum Bars at a Tinkerer's Workbench.
 * Damage increase is of 8% per enemy up to 8 enemies hooked, or 2% per enemy if more than 8 are hooked.
 
-### Redirector Wire ###
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Accessories/Wires/RedirectorWire.png]] Redirector Wire ###
 * Thorns damage is instead dealt equally to all enemies with your bobber attached.
 * Crafted with a Link Cable and 5 diamonds at a Tinkerer's Workbench.
 * This means, if you had 10% thorns and received a 50 damage hit, the hitting enemy would take no damage and all the hooked enemies would take 5 damage.
 
-### Thorny Redirector Wire ###
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Accessories/Wires/ThornyRedirectorWire.png]] Thorny Redirector Wire ###
 * An upgrade to the above wire, Deals thorns damage to both attacker and all enemies attached equally.
 * Crafted with a Redirector Wire, 5 Thorns Potions and 25 Cactus at a Tinkerer's Workbench.
 * This means, if you had 10% thorns and received a 50 damage hit, the hitting enemy would take 5 damage and all the hooked enemies would take 5 damage.
 
-### Moon Wire ###
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Accessories/Wires/MoonWire.png]] Moon Wire ###
 * Fishing Damage is affected by Moon phase, weather and time of day, same as fishing.
 * Crafted with High Test Fishing Line and a Moon Charm at a Tinkerer's Workbench.
 * Most Damage Possible with this accessory is early morining, raining during a full moon, reaching 80% damage increase, while the lowest possible is New moon, clear sky in the afternoon/ midnight, where it decreases damage by 20%.
 
-### Syphoning Wire ###
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Accessories/Wires/SyphoningWire.png]] Syphoning Wire ###
 * Provides 10% Mana Syphoning from damage dealt with a rod.
 * Crafted with High Test Fishing Line, 1 Energy Amalgamate, 5 Fractalite Bar and 5 Mana Crystals at a Tinkerer's Workbench.
 
-### Vampiric Wire ###
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Accessories/Wires/VampiricWire.png]] Vampiric Wire ###
 * Provides 10% Life Steal from damage dealt with a rod.
 * Crafted with High Test Fishing Line, 5 Energy Amalgamate, 5 Fractalite Bar and 5 Life Crystals at a Tinkerer's Workbench.
 * This is amongst the most powerful items in the mod, as with a High level battlerod, it is well possible to drain 100+ health per bob.
@@ -166,47 +166,47 @@ A "Loose" collection of accessories that cause a variety of different effects. M
 ## Hooks ##
 Another loose collection of vaguely related items, they are mostly oriented to increase damage output on certain conditions.
 
-### Barbed Hook ###
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Accessories/Hooks/BarbedHook.png]] Barbed Hook ###
 * Increases fishing Critical chance by 10%
 * Crafted with 25 Spikes and one hook at a Tinkerer's Workbench.
 
-### Super Barbed Hook ###
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Accessories/Hooks/SuperBarbedHook.png]] Super Barbed Hook ###
 * Increases fishing Critical chance by 20%
 * Crafted with 25 Wooden Spikes and one Barbed Hook at a Tinkerer's Workbench.
 
-### Rusty Hook ###
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Accessories/Hooks/RustyHook.png]] Rusty Hook ###
 * Increased fishing damage while enemy is under water (by 20%)
 * Drops from any enemy killed while underwater with 4% chance
 
-### Sealed Hook ###
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Accessories/Hooks/SealedHook.png]] Sealed Hook ###
 * Decreases hooked enemy damage by 20%
 * Crafted with 3 Star Mix, 5 Souls of Night and one Hook at a Tinkerer's Workbench.
 
-### Heavenly Hook ###
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Accessories/Hooks/HeavenlyHook.png]] Heavenly Hook ###
 * Increases damage based on player altitude.
 * Crafted with 5 Fallen Stars, 15 Sunplate blocks, 5 Souls of Light and one Hook at a Tinkerer's Workbench.
 * Maximum damage possible is while in space (or, counterintuitively, in hell), increasing by 30%
 
-### Hook Set ###
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Accessories/Hooks/HookSet.png]] Hook Set ###
 * Combines the effects of the last 4 hooks in one.
 * Crafted with one of each last 4 hooks, one hook (the vanilla one) and 5 cobweb at a Tinkerer's Workbench.
 * Cannot be equipped if one of the component hooks is also equipped, but all 4 component hooks can be equipped in parallel.
 
-### Currency Hook ###
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Accessories/Hooks/CurrencyHook.png]] Currency Hook ###
 * 0.5% chance for an hooked enemy to drop some money after a bob. Money types change with game progression.
 * Crafted with a Lucky Coin and a hook at a Tinkerer's Workbench.
 * Chance for Silver Coins only after hardmode and chance for Gold Coins only after Plantera.
 
-### Crate Calling Hook ###
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Accessories/Hooks/CrateCallingHook.png]] Crate Calling Hook ###
 * 5% chance for the enemy dropping a crate on kill. Crate type depends on the rod used.
 * Crafted with 5 Wooden Crates and a hook at a Tinkerer's Workbench.
 * It has a chance to collect wooden, iron and golden crates, as well as the crates the rod can catch.
 
-### Urgency Bob Speeder ###
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Accessories/Hooks/UrgencyBobSpeeder.png]] Urgency Bob Speeder ###
 * Increases bob speed by up to 75% the lower the user health is.
 * Crafted with 3 Star Mix, 5 Souls of Night  5 Souls of Light and one Hook at a Tinkerer's Workbench.
 
-### Wormicide ###
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Accessories/Hooks/Wormicide.png]] Wormicide ###
 * Doubles fishing damage on Worm-type enemies
 * Crafted with 25 cobweb, 5 Flasks of Poison and 1 hook at a Tinkerer's Workbench.
 * This is one of the most situational-yet-useful accessories in the mod. Try to craft one as early as possible to deal with the Eater of Worlds and The Destroyer.
