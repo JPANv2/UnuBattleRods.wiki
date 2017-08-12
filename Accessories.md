@@ -211,6 +211,12 @@ Another loose collection of vaguely related items, they are mostly oriented to i
 * Crafted with 25 cobweb, 5 Flasks of Poison and 1 hook at a Tinkerer's Workbench.
 * This is one of the most situational-yet-useful accessories in the mod. Try to craft one as early as possible to deal with the Eater of Worlds and The Destroyer.
 
+## Capes ##
+
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Accessories/Capes/WormCape.png]] Cape of Worms ###
+* Every once in a while, generates one worm. Worm type can be normal, Golden (very rarely) or Truffle (if in a mushroom Biome, rarely). Truffle Worms will not flee from you.
+* Crafted with Black Thread (from the Clothier), 40 Worms and 10 Enchanted Nightcrawlers.
+
 ## Other Accessories ##
 There are some accessories that are not categorized in the above categories.
 
