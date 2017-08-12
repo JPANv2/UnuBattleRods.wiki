@@ -235,9 +235,9 @@ This rod does double damage vs bosses. It also has a very high base attack. If c
 ## [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Rods/HardMode/HardTriadBattlerod.png]] Hard Triad Battle Rod [[https://github.com/JPANv2/UnuBattleRods/blob/master/Projectiles/Bobbers/HardMode/HardTriadBobber.png]] ##
 [[https://github.com/JPANv2/UnuBattleRods/blob/master/wiki_images/Battlerods/Hard%20Mode%20Rods/HardTriad_Battlerod.png]]
 
-Recipe: 1 Frost, 1 Forbidden and 1 Hallowed Battlerods, 2 Frost Cores, 2 Forbidden Fragments, 1 Energy Amalgamate, 5 Cobweb @ Mythril/Orichalcum Anvil
+Recipe: 1 Frost, 1 Forbidden and 1 Hallowed Battlerods, 2 Frost Cores, 2 Forbidden Fragments, 5 Lesser Energy Amalgamate, 5 Cobweb @ Mythril/Orichalcum Anvil
 
-This rod does double damage vs regular enemies, 1.2x vs bosses, inflicts Frost Fire and creates Sandnados. It is a good rod, but, oh, the price... Getting the Frost Cores and Forbidden Fragments is a pain, but the real shame lies with the Energy Amalgamate, which requires Ectoplasm to do, forcing it to be post-plantera. By that time, other, more lively rods take its place as more useful than most.
+This rod does double damage vs regular enemies, 1.2x vs bosses, inflicts Frost Fire and creates Sandnados. It is a good rod, but, oh, the price... Getting the Frost Cores and Forbidden Fragments is a pain. As of Version 1.1, this rod is only post-mechanical bosses, not Post Plantera. This increases its uses by a lot.
 
 ## [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Rods/HardMode/SpookyBattlerod.png]] Spooky Battle Rod [[https://github.com/JPANv2/UnuBattleRods/blob/master/Projectiles/Bobbers/HardMode/SpookyBobber.png]] ##
 [[https://github.com/JPANv2/UnuBattleRods/blob/master/wiki_images/Battlerods/Hard%20Mode%20Rods/Spooky_Battlerod.png]]
