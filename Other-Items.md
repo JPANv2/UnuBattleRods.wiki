@@ -3,15 +3,20 @@ This mod currently adds 3 new materials, one pre-hardmode, one post plantera and
 
 ### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Materials/StarMix.png]] Star Mix ###
 * Crafted with 20 gel and one fallen star.
-* It's useful throughout the run, for both one Battlerod and multiple acessories.
+* It's useful throughout the run, for both one Battlerod, one armor set and multiple acessories.
+
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Materials/LesserEnergyAmalgamate.png]] Lesser Energy Amalgamate ### 
+* Crafted with 5 Souls of Night and Light, 3 Souls of Flight and 1 of each boss soul.
+* Used for the Hard Triad set of rod and armor.
 
 ### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Materials/EnergyAmalgamate.png]] Energy Amalgamate ### 
 * Crafted with 25 of both Souls of Night and Light, 15 Souls of Flight, 5 of each boss soul and 2 Ectoplasm.
-* It's used for a couple of post-plantera Battlerods, accessories and the next material.
+* Also crafted with 5 Lesser Energy Amalgamate and 2 Ectoplasm.
+* It's used for the Lifeforce Battlerod and armor, accessories and the next material.
 
 ### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Materials/FractaliteBar.png]] Fractalite Bars ### 
 * Crafted with one Energy Amalgamate, 10 of each pillar fragment, 5 Hallowed Bars and 5 Luminite Bars. 
-* It's used to craft the most powerful items in this mod (one post-moonlord Battlerod and some accessories).
+* It's used to craft the most powerful items in this mod (one post-moonlord Battlerod, one armor set and some accessories).
 
 # Potions
 This mod adds 5 Potions, 4 related with bob Escalation and one about bob speed. All the potions have an 8 minute duration.
