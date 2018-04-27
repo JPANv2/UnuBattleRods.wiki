@@ -31,7 +31,7 @@ There are currently 4 knives in this mod:
 * It Inflicts the Frost Fire debuff on every hit, causing trailing damage between strikes.
 
 ## Lures ##
-Accessories that modify the amount of bobbers shot by your battlerod. Remember that damage is distributed equally between bobbers, so the more you have, the smaller their individual damage. Only one of them can be equipped at a time. It contains:
+Accessories that modify the amount of bobbers shot by your battlerod. Remember that damage is distributed equally between bobbers, so the more you have, the smaller their individual damage. Only one of them can be equipped at a time. As of v 1.2 there are two recipes available for building most lures, with the costlier one being the default recipe. It contains:
 
 ### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Accessories/Lures/Omnilure.png]] Omnilure ###
 * Forces your battlerod to shoot only one bobber, but increases its damage by 15%.
@@ -50,22 +50,26 @@ Accessories that modify the amount of bobbers shot by your battlerod. Remember t
 
 ### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Accessories/Lures/QuadLure.png]] Quad Lure ###
 * Increases your bobbers by four.
-* Crafted with two double lures and 10 cobweb at the Workbench.
+* With Harder Lures enabled, it is crafted with two double lures, 25 Cobweb and 6 Star Mix.
+* Formerly it was crafted with two double lures and 10 cobweb at the Workbench.
 * Still useful against multiple smaller enemies, although it would be very hard to hit 5 enemies at once.
 
 ### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Accessories/Lures/OctoLure.png]] Octo Lure ###
 * Increases your bobbers by eight.
-* Crafted with two quad lures and 10 cobweb at the Tinkerer's Workbench.
+* With Harder Lures enabled, it is crafted with two quad lures, 25 Cobweb and 4 Energy Amalgamate.
+* Formerly it was crafted with two quad lures and 10 cobweb at the Tinkerer's Workbench.
 * Limit of useful against multiple smaller enemies, some late game fishing rods still can handle the diluted damage, but more than that it's probably not worth it (for fighting, that is).
 
 ### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Accessories/Lures/BoxOfLures.png]] Box of Lures ###
 * Increases your bobbers by sixteen.
-* Crafted with two octo lures, 10 cobweb and 5 mythril/orichalcum at the Tinkerer's Workbench.
+* With Harder Lures enabled, it is crafted with two octo lures, 25 Cobweb, 8 Energy Amalgamate and 5 Luminite Bars.
+* Formerly it was crafted with two octo lures, 10 cobweb and 5 mythril/orichalcum at the Tinkerer's Workbench.
 * This and the next lure are mainly for Fishing.
 
 ### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Accessories/Lures/BoxOfCountlessLures.png]] Box of Countless Lures ###
 * Increases your bobbers by thirty-two.
-* Crafted with two boxes of lures, 10 cobweb and 5 Chlorophyte at the Tinkerer's Workbench.
+* With Harder Lures enabled, it is crafted with two boxes of lures, 25 Cobweb and 12 Fractalite Bars.
+* Formerly it was crafted with two boxes of lures, 10 cobweb and 5 Chlorophyte at the Tinkerer's Workbench.
 * This + Stardust Battlerod is the maximum number of bobbers you can have in this version of the mod.
 
 ## Metronomes ##
