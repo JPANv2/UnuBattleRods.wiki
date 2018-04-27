@@ -1,5 +1,7 @@
 # Materials
-This mod currently adds 3 new materials, one pre-hardmode, one post plantera and one post moon lord.
+This mod currently adds 4 new materials, one pre-hardmode, one post mechanical bosses, one post plantera and one post moon lord.
+
+## Crafted Materials
 
 ### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Materials/StarMix.png]] Star Mix ###
 * Crafted with 20 gel and one fallen star.
@@ -17,6 +19,24 @@ This mod currently adds 3 new materials, one pre-hardmode, one post plantera and
 ### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Materials/FractaliteBar.png]] Fractalite Bars ### 
 * Crafted with one Energy Amalgamate, 10 of each pillar fragment, 5 Hallowed Bars and 5 Luminite Bars. 
 * It's used to craft the most powerful items in this mod (one post-moonlord Battlerod, one armor set and some accessories).
+
+## New Drops
+This mod also adds 4 new drops to existing enemies
+
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Materials/BetsyScales.png]] Betsy Scales
+
+Dropped by Betsy, this drop allows you to craft Betsy's Curse Bait and the new Betsy Battle Rod.
+
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Materials/Shadowflame.png]] Shadowflame
+Dropped by the Goblin Summoners, it is used to craft it's weapons and Shadowflame bait.
+
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Materials/FlinxFur.png]] Flinx Fur
+
+Dropped by Snow Flinx, it's only use is to craft Snow Sloth (Flinx) Armor. Also sells for decent money for early game.
+
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Materials/FungalSpores.png]] Fungal Spores
+
+Dropped by any enemy killed in a Glowing Mushroom biome, it is used to craft the Snow Sloth (Flinx) Armor and as an alternative to Nanites for Confusion Bait.
 
 # Potions
 This mod adds 5 Potions, 4 related with bob Escalation and one about bob speed. All the potions have an 8 minute duration.
