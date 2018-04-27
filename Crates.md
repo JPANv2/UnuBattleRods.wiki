@@ -53,16 +53,21 @@ This crate can be caught by fishing in the Hallow, Crimson or Corruption, as wel
 This crate can only be fished with a Corrupt Battle Rod or Evil Rod Of Darkness. It contains:
 * 1/2500 chance post-plantera to contain a Scourge of the Corruptor;
 * 1/25 chance in hardmode to contain one of the Corrupt Mimic Drops;
+* 1/25 chance to contain any Shadow Orb drop;
 * 1/5 chance to contain between 10 and 30 Rotten Chunks;
 * 1/3 chance to contain between 2 and 8 Shadow Scales;
+* 1/3 chance in hardmode to contain Cursed Flame;
 * Between 5 and 25 Demonite Ore.
 
 ### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Crates/CrimsonCrate.png]] Crimson Crate ###
 This crate can only be fished with a Crimson Battle Rod or Evil Rod Of Blood. It contains:
 * 1/2500 chance post-plantera to contain Vampire Knives;
+* 1/50 chance to contain a Meat Grinder;
 * 1/25 chance in hardmode to contain one of the Crimson Mimic Drops;
+* 1/25 chance to contain any Crimson Heart drop;
 * 1/5 chance to contain between 10 and 30 Vertebrae;
 * 1/3 chance to contain between 2 and 8 Tissue Samples;
+* 1/3 chance in hardmode to contain Ichor;
 * Between 5 and 25 Crimtane Ore.
 
 ### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Crates/MeteorCrate.png]] Meteor Crate ###
@@ -92,7 +97,12 @@ This crate can only be fished with a Bee Battle Rod in honey. It contains:
 This crate can only be fished with a Hallowed Battle Rod. It contains:
 * 1/2500 chance post-plantera to contain a Rainbow Gun;
 * 1/25 chance in hardmode to contain one of the Hallowed Mimic Drops;
-* Between 2 and 12 Hallowed Bars.
+* Drops either: 
+  * 2/5 chance for 4 to 12 Pixie Dust;
+  * 2/5 chance for 4 to 12 Crystal Shard;
+  * 1/5 chance for 2 to 5 Unicorn Horns;
+* Between 2 and 12 Hallowed Bars;
+* If Thorium is present, 1/10 chance to drop either 1 to 3 Live Cells or 2 to 6 Strange Plating.
 
 ### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Crates/SpookyCrate.png]] Spooky Crate ###
 This crate can only be fished with a Spooky Battle Rod. It contains:
@@ -123,4 +133,5 @@ This crate can only be fished with the Lunar Battle Rods and Fractalite Battle R
 * 1/25 chance to contain a Moon Lord Drop;
 * 1/3 chance to contain 10 to 51 of either Luminite Arrows or Bullets;
 * Between 4 and 24 Luminite Ore;
-* Between 2 and 20 of one of the Vanilla Fragments.
+* Between 2 and 20 of one of the Vanilla Fragments and, if Thorium is detected, also its two fragments;
+* 1/8 chance if Sacred Tools is detected to drop Quasar Fragments.
