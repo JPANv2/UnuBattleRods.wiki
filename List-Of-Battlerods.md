@@ -96,6 +96,13 @@ Recipe: 10 Crimtane Bars, 2 Tissue Samples ,5 Cobweb @ Anvil
 
 Its special effect is converting ~10% of damage dealt into health, which is a pretty damn neat ability. In fact, this alone makes this rod good for most of the early game. Only problem is that you have to fight a Brain of Cthulhu and defeat enough creepers to get 2 tissue samples. You don't even have to beat it, as then fishing for Crimson crates should net you enough tissue samples to make a pickaxe and some armor.
 
+## [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Rods/NormalMode/CoolerBattlerod.png]] Cooler Battle Rod [[https://github.com/JPANv2/UnuBattleRods/blob/master/Projectiles/Bobbers/NormalMode/CoolerBobber.png]] ##
+[[https://github.com/JPANv2/UnuBattleRods/blob/master/wiki_images/Battlerods/Normal%20Mode%20Rods/Cooler_Battlerod.png]]
+
+Drops from the Cooler boss
+
+It is nearly worthless in terms of raw damage (1...), but it can use the most amount of Powered Baits of all the Battle Rods. It can therefore be useful in Cooperative situations, such as aiding a fellow player dump the most damage, by the use of Ichor, Betsy's Curse and Oil Baits. Its uses are limited, but Frost Fire/ Solar Fire/ Oil Combination deals quite a bit of damage that completely negates Defense, such as in battles with the Dungeon Guardian.
+
 ## [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Rods/NormalMode/JungleBattlerod.png]] Jungle Battle Rod [[https://github.com/JPANv2/UnuBattleRods/blob/master/Projectiles/Bobbers/NormalMode/JungleBobber.png]] ##
 [[https://github.com/JPANv2/UnuBattleRods/blob/master/wiki_images/Battlerods/Normal%20Mode%20Rods/Jungle_Battlerod.png]]
 
@@ -239,6 +246,15 @@ Recipe: 1 Frost, 1 Forbidden and 1 Hallowed Battlerods, 2 Frost Cores, 2 Forbidd
 
 This rod does double damage vs regular enemies, 1.2x vs bosses, inflicts Frost Fire and creates Sandnados. It is a good rod, but, oh, the price... Getting the Frost Cores and Forbidden Fragments is a pain. As of Version 1.1, this rod is only post-mechanical bosses, not Post Plantera. This increases its uses by a lot.
 
+Further testing with this rod (and the Forbidden one) demonstrates that the best use for it is to use it in a shallow pool of water under a bunch of enemies, as the Sandnados deal a ton of damage to lesser enemies.
+
+## [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Rods/HardMode/BeeteoriteBattlerod.png]] Beeteorite Rod [[https://github.com/JPANv2/UnuBattleRods/blob/master/Projectiles/Bobbers/HardMode/BeeteoriteBobber.png]] ##
+[[https://github.com/JPANv2/UnuBattleRods/blob/master/wiki_images/Battlerods/Hard%20Mode%20Rods/Beeteorite_Battlerod.png]]
+
+Recipe: 1 Bee Battlerod, 1 Meteorite Battlerod, 5 Lesser Energy Amalgamate, 5 Cobweb @ Mythril/Orichalcum Anvil 
+
+A direct evolution of the Bee Battlerod, this rod excels in crowd control, with its several Fire Bees that not only deal damage, but also inflict up to 2 Powered Bait Debuffs on contact, plus its natural On Fire. It is a very good rod with incredible damage because of the number of bees it spawns. The only problem is trying to keep the bobbers from attaching to lesser enemies and stopping the bees.
+
 ## [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Rods/HardMode/SpookyBattlerod.png]] Spooky Battle Rod [[https://github.com/JPANv2/UnuBattleRods/blob/master/Projectiles/Bobbers/HardMode/SpookyBobber.png]] ##
 [[https://github.com/JPANv2/UnuBattleRods/blob/master/wiki_images/Battlerods/Hard%20Mode%20Rods/Spooky_Battlerod.png]]
 
@@ -273,7 +289,9 @@ Can catch Chlorophyte crates in any body of water.
 
 Recipe: 12 Chlorophyte Bars, 12 Beetle Husks, 5 Cobweb @ Mythril/Orichalcum Anvil
 
-Its an upgraded Bee Battle Rod, meaning it is very good at crowd control, which this mod seriously lacks. Just for that, it is worth getting. Usually, getting the drop you want from the golem will net you the beetle husks needed for this upgrade, and the chlorophyte is easy to get, so it's pretty much free to try it out.
+Its an upgraded Beeteorite Battle Rod, meaning it is very good at crowd control, which this mod seriously lacks. Just for that, it is worth getting. Usually, getting the drop you want from the golem will net you the beetle husks needed for this upgrade, and the chlorophyte is easy to get, so it's pretty much free to try it out.
+
+As of v1.2, the beetles inflict one Powered Debuff on hit, and spawn much, much more frequently. Setting a set of Beetle bobbers a small distance away from a Old One's Army portal will net you many kills (which, in multiplayer, rarely count for the progress, for some reason).
 
 ## [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Rods/HardMode/ShroomiteBattlerod.png]] Shroomite Battle Rod [[https://github.com/JPANv2/UnuBattleRods/blob/master/Projectiles/Bobbers/HardMode/ShroomiteBobber.png]] ##
 [[https://github.com/JPANv2/UnuBattleRods/blob/master/wiki_images/Battlerods/Hard%20Mode%20Rods/Shroomite_Battlerod.png]]
@@ -308,6 +326,20 @@ This is the rod I've been mentioning as the one of the best pre-moonlord rods. I
 Cannot be crafted. Can only be obtained as a drop from Duke Fishron, with 1/5 chances.
 
 This rod is a direct upgrade to the Shroomite one. More damage, more speed, bubbles instead of mushrooms... Too bad it's so rare, and slightly outclassed by the general utility of the Lifeforce Rod.
+
+## [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Rods/HardMode/BetsyBattlerod.png]] Betsy Battle Rod [[https://github.com/JPANv2/UnuBattleRods/blob/master/Projectiles/Bobbers/HardMode/BetsyBobber.png]] ##
+[[https://github.com/JPANv2/UnuBattleRods/blob/master/wiki_images/Battlerods/Hard%20Mode%20Rods/Betsy_Battlerod.png]]
+
+Recipe: 16 Chlorophyte, 8 Betsy Scales, 5 Cobweb @ Mythril/Orichalcum Anvil
+
+This rod inflicts Betsy's Curse and two more Powered Baits of your choice, while tearing down enemies with its high attack. It's biggest drawback is that getting the 8 Betsy scales requires about 2 full runs of the Old One's Army, which is not a Battlerod-friendly event. Using the Beetle Battle Rod might help a lot.
+
+## [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Rods/HardMode/DragonMixBattlerod.png]] Dragon Mix Battle Rod [[https://github.com/JPANv2/UnuBattleRods/blob/master/Projectiles/Bobbers/HardMode/DragonMixBobber.png]] ##
+[[https://github.com/JPANv2/UnuBattleRods/blob/master/wiki_images/Battlerods/Hard%20Mode%20Rods/DragonMix_Battlerod.png]]
+
+Recipe: 1 Betsy Battle Rod, 1 Fishron Battle Rod, 2 Energy Amalgamate, 5 Cobweb @ Mythril/Orichalcum Anvil
+
+This rod is a direct upgrade to the Betsy Battle Rod, trading a bit of Raw Damage for double Bob Speed and shooting bubbles. It does everything the Betsy Rod can do, but better. If you can get a Betsy Battle Rod, you can definitely get a Fishron Battle Rod and create this one, and it's a real improvement.
 
 ## [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Rods/HardMode/TerraBattlerod.png]] Terra Battle Rod [[https://github.com/JPANv2/UnuBattleRods/blob/master/Projectiles/Bobbers/HardMode/TerraBobber.png]] ##
 [[https://github.com/JPANv2/UnuBattleRods/blob/master/wiki_images/Battlerods/Hard%20Mode%20Rods/Terra_Battlerod.png]]
