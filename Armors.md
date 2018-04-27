@@ -25,6 +25,58 @@ This is the first available fishing armor, and is roughly the same strength as C
 - Increases Fishing skill by 3
 - Recipe: 6 Silk, 3 Wood (any), 3 Cactus at the Loom
 
+## [[https://github.com/JPANv2/UnuBattleRods/blob/master/wiki_images/Armor/SnowSlothArmor.PNG]] Snow Sloth Armor ##
+- Total defense: 15
+- Increases Fishing skill by 11
+- Increases Fishing damage and Bob Speed by 8%
+- Set Bonus: Immune to Chilled and Frozen debuffs, +4 defence and 2 life regen when on Snow and Mushroom Biomes (+20 Defence and +10 Life regen on Hard mode). Also, increases knockback by either 2x or 10x in hardmode.
+
+The first of the two situational armors added by the 1.2 update, this armor can be easy or very hard to get a hold of, as it requires Flinx Fur, a 100% drop from Flinx in pre-hardmode (and 20% drop in hardmode), and Flinxes can be very difficult to find. It is definitely an upgrade to the Vacation Armor, but how useful it is to you depends on how quickly you find the Flinx fur and a Mushroom Biome. In Expert, it is much more useful because the Chilled debuff is so common there.
+
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Armors/NormalMode/FlinxHat.png]] Flinx Hat
+- Defense: 4
+- Increases Fishing Skill by 3
+- Increases Fishing damage and Bob Speed by 3%
+- Recipe: 2 Flinx Fur and 5 Fungal Spores at a Workbench
+
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Armors/NormalMode/SnowSlothVest.png]] Snow Sloth Vest
+- Defense: 6
+- Increases Fishing Skill by 5
+- Increases Fishing damage and Bob Speed by 3%
+- Recipe: 2 Flinx Fur and 10 Fungal Spores at a Workbench
+
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Armors/NormalMode/SnowSlothPants.png]] Snow Sloth Pants
+- Defense: 5
+- Increases Fishing Skill by 3
+- Increases Fishing damage and Bob Speed by 2%
+- Recipe: 1 Flinx Fur and 8 Fungal Spores at a Workbench
+
+## [[https://github.com/JPANv2/UnuBattleRods/blob/master/wiki_images/Armor/WerewolfArmor.png]] Werewolf Armor
+- Total defense: 19 (as low as 16 on the New moon, or as high as 95 during Eclipse, Frost and Pumpkin Moons)
+- Increases Fishing skill by 14 (as low as 11 on New Moon or as high as 70 during Eclipse, Frost and Pumpkin Moons)
+- Increases Fishing damage and Bob Speed by 19% (as low as 16% on New Moon or as high as 75% during Eclipse, Frost and Pumpkin Moons, including set bonus)
+- Set Bonus: Increases Fishing Damage and Bob Speed by 5%. Werewolves like you (means you're immune to werewolves).
+
+This is the 2nd situational Armor added with v1.2, and its thing is that the Moon affects your stats, with 0.8x base with a New moon, 1.2x base with a Full Moon, 2x with a Blood Moon and 5x(!) during Eclipses, Frost and Pumpkin Moons. This makes this armor extremely desirable for Event Farming, even if it is an pre-hardmode set, although the materials required may be a bit hard to gather in a pure fishing run. All in all, this is a great, if situational, armor set. Oh, and it makes werewolves ignore you.
+
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Armors/NormalMode/WerewolfHat.png]] Werewolf Hat
+- Defense: 6
+- Increases Fishing Skill by 5
+- Increases Fishing damage and Bob Speed by 5%
+- Recipe: 30 Rotten Chunks/ Vertebrae and 10 Tissue Samples at an Anvil
+
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Armors/NormalMode/WerewolfVest.png]] Werewolf Vest
+- Defense: 7
+- Increases Fishing Skill by 5
+- Increases Fishing damage and Bob Speed by 5%
+- Recipe: 50 Rotten Chunks/ Vertebrae and 20 Tissue Samples at an Anvil
+
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Armors/NormalMode/WerewolfPants.png]] Werewolf Pants
+- Defense: 6
+- Increases Fishing Skill by 4
+- Increases Fishing damage and Bob Speed by 4%
+- Recipe: 40 Rotten Chunks/ Vertebrae and 15 Tissue Samples at an Anvil
+
 ## [[https://github.com/JPANv2/UnuBattleRods/blob/master/wiki_images/Armor/StarmixArmor.png]] Star Mix Armor ##
 - Total defense: 25 (50 in Hardmode)
 - Increases Fishing skill by 20
@@ -51,6 +103,33 @@ It starts out the same strength as Molten armor, making it one of the most power
 - Increases Fishing skill by 6
 - Increases Bob Speed by 5%
 - Recipe: 1 Legs from each pre-hardmode ore tier (or bar equivalent) and 4 Star Mix at the Anvil
+
+
+## [[https://github.com/JPANv2/UnuBattleRods/blob/master/wiki_images/Armor/BeeteoriteArmor.png]] Beeteorite Armor
+- Total defense: 23
+- Increases Fishing skill by 15
+- Increases Fishing damage by 8% and Bob Speed by 10% 
+- Set Bonus: Periodically releases Fire Bees. Fire Bees damage based on held rod. They will also carry bits of your bait and inflict those debuffs on the enemy.
+
+The last pre-hardmode armor added in v1.2, this armor is very useful for crowd control. Bees are released every few seconds in sets of 2 or 3, and home in on the nearest enemy (if they spawned without colliding with something). These bees will also inflict your baits debuffs on the enemy for free, if you have some active. Their damage is the same as the rod you are holding, meaning this set can be useful even into hardmode, if you can deal with the lack of defense.
+
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Armors/NormalMode/BeeteoriteHat.png]] Beeteorite Hat
+- Defense: 7
+- Increases Fishing Skill by 5
+- Increases Bob Speed by 6%
+- Recipe: 10 Meteorite Bars and 8 Bee Wax at an Anvil
+
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Armors/NormalMode/BeeteoriteVest.png]] Beeteorite Vest
+- Defense: 9
+- Increases Fishing Skill by 5
+- Increases Fishing damage 8%
+- Recipe: 20 Meteorite Bars and 12 Bee Wax at an Anvil
+
+### [[https://github.com/JPANv2/UnuBattleRods/blob/master/Items/Armors/NormalMode/BeeteoritePants.png]] Beeteorite Pants
+- Defense: 7
+- Increases Fishing Skill by 5
+- Increases Bob Speed by 6%
+- Recipe: 15 Meteorite Bars and 10 Bee Wax at an Anvil
 
 # Hardmode Sets #
 
